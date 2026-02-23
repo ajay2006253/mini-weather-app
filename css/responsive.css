@@ -1,0 +1,16 @@
+@media (max-width: 720px){
+  .forecast{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 420px){
+  .topbar{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+  }
+  .forecast{
+    grid-template-columns: 1fr;
+  }
+}

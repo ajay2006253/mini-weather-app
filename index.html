@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Weather App</title>
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🌤</span>
+      <div>
+        <h1>Mini Weather</h1>
+        <p class="subtitle">Internship Task-1 • API Integration</p>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <button class="btn ghost" id="themeBtn" type="button">🌙 Mode</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="search-row">
+        <input id="cityInput" class="input" type="text" placeholder="Enter city (e.g., Bhubaneswar)" />
+        <button class="btn" id="searchBtn" type="button">Search</button>
+        <button class="btn secondary" id="locationBtn" type="button">📍 Use My Location</button>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <div id="current" class="current"></div>
+
+      <h2 class="section-title">5-Day Forecast</h2>
+      <div id="forecast" class="forecast"></div>
+
+      <h2 class="section-title">Next 12 Hours (Temperature)</h2>
+      <div class="chart-wrap">
+        <canvas id="tempChart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Developed by Ajay Kumar • CODTECH Full Stack Internship • Task-1</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
